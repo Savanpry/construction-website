@@ -1,0 +1,291 @@
+.services-quality {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  padding-block: clamp(5rem, 3.5rem + 6vw, 10rem);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Section Metadata Row */
+.services-quality__header {
+  margin-bottom: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
+}
+
+.services-quality__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(0.875rem, 0.7rem + 0.6vw, 1.25rem);
+}
+
+.services-quality__meta-item {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--color-muted);
+}
+
+.services-quality__meta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-primary);
+}
+
+.services-quality__marker {
+  width: 7px;
+  height: 7px;
+  background-color: #7c6547;
+  flex-shrink: 0;
+}
+
+.services-quality__divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+}
+
+/* Editorial Introduction */
+.services-quality__intro {
+  max-width: 58rem;
+  margin-bottom: clamp(3.25rem, 2.4rem + 4vw, 6rem);
+}
+
+.services-quality__eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #7c6547;
+  margin-bottom: clamp(0.85rem, 1.3vw, 1.25rem);
+}
+
+.services-quality__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.2rem + 4vw, 5.5rem);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  color: var(--color-primary);
+  margin-bottom: clamp(1.25rem, 1.8vw, 2rem);
+}
+
+.services-quality__headline-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.services-quality__headline-inner {
+  display: block;
+}
+
+.services-quality__headline-accent {
+  color: #7c6547;
+}
+
+.services-quality__subtext {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.94rem + 0.35vw, 1.25rem);
+  line-height: 1.6;
+  color: rgba(21, 21, 21, 0.8);
+  max-width: 40rem;
+}
+
+/* Asymmetric Two-Column Composition (46fr Visual / 54fr Commitments) */
+.services-quality__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+  gap: clamp(2.5rem, 2rem + 3.5vw, 5.5rem);
+  align-items: start;
+}
+
+/* Portrait Architectural Detail Column */
+.services-quality__figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.services-quality__media-mask {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: #e6e1d7;
+}
+
+.services-quality__image-parallax {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  top: 0;
+}
+
+@media (min-width: 901px) and (min-height: 700px) and (hover: hover) and (pointer: fine) {
+  .services-quality__image-parallax {
+    height: 112%;
+    top: -6%;
+  }
+}
+
+.services-quality__image-reveal {
+  width: 100%;
+  height: 100%;
+  transform-origin: center center;
+}
+
+.services-quality__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+}
+
+.services-quality__figcaption {
+  margin-top: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--color-muted);
+}
+
+.services-quality__caption-code {
+  color: var(--color-primary);
+}
+
+/* Technical Commitment Entries Column */
+.services-quality__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.services-quality__item {
+  position: relative;
+  padding-block: clamp(1.75rem, 1.35rem + 1.8vw, 2.75rem);
+}
+
+.services-quality__item:first-child {
+  padding-top: clamp(0.5rem, 0.4rem + 0.5vw, 0.85rem);
+}
+
+.services-quality__item-divider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+}
+
+.services-quality__bottom-rule {
+  height: 1px;
+  width: 100%;
+  background-color: var(--border-color);
+}
+
+.services-quality__item-row {
+  display: grid;
+  grid-template-columns: clamp(2.5rem, 2rem + 1.5vw, 3.75rem) minmax(0, 1fr);
+  gap: clamp(0.75rem, 1.2vw, 1.5rem);
+  align-items: baseline;
+}
+
+.services-quality__item-index {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #7c6547;
+}
+
+.services-quality__item-content {
+  min-width: 0;
+}
+
+.services-quality__item-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 1.05rem + 1.3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--color-primary);
+  margin-bottom: clamp(0.55rem, 0.8vw, 0.85rem);
+}
+
+.services-quality__item-title-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.services-quality__item-title-inner {
+  display: block;
+}
+
+.services-quality__item-desc {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.62;
+  color: rgba(21, 21, 21, 0.8);
+  max-width: 36rem;
+}
+
+/* Tablet & Mobile: Natural Single-Column DOM Order (Intro -> Photo -> 4 Entries) */
+@media (max-width: 900.98px) {
+  .services-quality__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(2.25rem, 2rem + 2vw, 3.5rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .services-quality__meta-tag {
+    display: none;
+  }
+
+  .services-quality__item-row {
+    grid-template-columns: 2.15rem minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services-quality__image-parallax {
+    height: 100%;
+    top: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .services-quality {
+    border-bottom-color: CanvasText;
+  }
+
+  .services-quality__divider,
+  .services-quality__item-divider,
+  .services-quality__bottom-rule {
+    background-color: CanvasText;
+  }
+
+  .services-quality__marker {
+    background-color: Highlight;
+  }
+
+  .services-quality__headline-accent,
+  .services-quality__item-index {
+    color: Highlight;
+  }
+}

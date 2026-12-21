@@ -1,0 +1,386 @@
+.about-principles {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  padding-block: clamp(4.5rem, 3rem + 5.5vw, 9.5rem);
+}
+
+/* Area A: Metadata & Editorial Introduction */
+.about-principles__header {
+  margin-bottom: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
+}
+
+.about-principles__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(0.875rem, 0.7rem + 0.6vw, 1.25rem);
+}
+
+.about-principles__meta-item {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--color-muted);
+}
+
+.about-principles__meta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-primary);
+}
+
+.about-principles__marker {
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.about-principles__divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+}
+
+.about-principles__intro {
+  margin-bottom: clamp(3rem, 2rem + 4vw, 5.5rem);
+}
+
+.about-principles__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.1rem + 4vw, 5.75rem);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+  color: var(--color-primary);
+  max-width: 64rem;
+  margin-bottom: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.about-principles__headline-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.about-principles__headline-inner {
+  display: block;
+}
+
+.about-principles__headline-accent {
+  color: #7C6547;
+}
+
+.about-principles__subtext {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.88rem + 0.35vw, 1.1875rem);
+  line-height: 1.6;
+  color: rgba(21, 21, 21, 0.78);
+  max-width: 34rem;
+}
+
+/* Area B: Vision & Mission Composition */
+.about-principles__pillars {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  margin-bottom: clamp(4rem, 3rem + 5vw, 8rem);
+}
+
+.about-principles__pillars-rule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+}
+
+.about-principles__pillars-rule--top {
+  top: 0;
+}
+
+.about-principles__pillars-rule--bottom {
+  bottom: 0;
+}
+
+.about-principles__pillars-sep {
+  width: 1px;
+  height: 100%;
+  background-color: var(--border-color);
+  transform-origin: top center;
+}
+
+.about-principles__pillar {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.75rem, 1.25rem + 2vw, 3rem);
+  padding-block: clamp(2.25rem, 1.75rem + 2.5vw, 4rem);
+}
+
+.about-principles__pillar:first-of-type {
+  padding-right: clamp(2rem, 1.25rem + 3vw, 4.5rem);
+}
+
+.about-principles__pillar:last-of-type {
+  padding-left: clamp(2rem, 1.25rem + 3vw, 4.5rem);
+}
+
+.about-principles__svg-wrap {
+  width: 100%;
+  max-width: 24rem;
+}
+
+.about-principles__svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-principles .svg-stroke-guide {
+  stroke: rgba(21, 21, 21, 0.25);
+  stroke-width: 1;
+}
+
+.about-principles .svg-stroke-primary {
+  stroke: #151515;
+  stroke-width: 1.5;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+.about-principles .svg-stroke-secondary {
+  stroke: #7C6547;
+  stroke-width: 1.1;
+  stroke-linecap: square;
+}
+
+.about-principles .svg-fill-accent {
+  fill: #7C6547;
+}
+
+.about-principles__pillar-meta {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #7C6547;
+  margin-bottom: 0.75rem;
+}
+
+.about-principles__pillar-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-primary);
+  margin-bottom: 0.875rem;
+}
+
+.about-principles__pillar-desc {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: rgba(21, 21, 21, 0.8);
+  max-width: 30rem;
+}
+
+/* Area C: Core Values Typography-Led Composition */
+.about-principles__values {
+  margin-bottom: clamp(3rem, 2rem + 4vw, 5.5rem);
+}
+
+.about-principles__values-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  margin-bottom: clamp(1.75rem, 1.25rem + 2vw, 3rem);
+}
+
+.about-principles__values-label {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #7C6547;
+}
+
+.about-principles__values-sub {
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+  color: var(--color-muted);
+}
+
+.about-principles__values-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-principles__value-rule {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+}
+
+.about-principles__value-content {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: baseline;
+  gap: clamp(1rem, 1rem + 2vw, 3rem);
+  padding-block: clamp(1.75rem, 1.25rem + 1.8vw, 3rem);
+}
+
+.about-principles__value-index {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #7C6547;
+}
+
+.about-principles__value-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.25rem + 1.8vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--color-primary);
+}
+
+.about-principles__value-title-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.about-principles__value-title-inner {
+  display: block;
+}
+
+.about-principles__value-desc {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.9rem + 0.25vw, 1.125rem);
+  line-height: 1.62;
+  color: rgba(21, 21, 21, 0.8);
+  max-width: 32rem;
+}
+
+/* Area D: Closing Philosophical Statement */
+.about-principles__closing-rule {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+  margin-bottom: clamp(1.75rem, 1.25rem + 2vw, 3rem);
+}
+
+.about-principles__closing-text {
+  --reveal-progress: 0%;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #7C6547;
+}
+
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .about-principles__closing-text {
+    background-image: linear-gradient(
+      90deg,
+      #7C6547 var(--reveal-progress),
+      #76726B var(--reveal-progress)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* Tablet & Mobile */
+@media (max-width: 960.98px) {
+  .about-principles {
+    padding-block: clamp(4rem, 3rem + 3.5vw, 6.25rem);
+  }
+
+  .about-principles__pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .about-principles__pillars-sep {
+    width: 100%;
+    height: 1px;
+    transform-origin: left center;
+  }
+
+  .about-principles__pillar:first-of-type {
+    padding-right: 0;
+  }
+
+  .about-principles__pillar:last-of-type {
+    padding-left: 0;
+  }
+
+  .about-principles__value-content {
+    grid-template-columns: 2.5rem 1fr;
+    row-gap: 0.75rem;
+  }
+
+  .about-principles__value-desc {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-principles__meta-tag {
+    display: none;
+  }
+
+  .about-principles__value-content {
+    grid-template-columns: 2rem 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-principles__closing-text {
+    --reveal-progress: 100%;
+    -webkit-text-fill-color: #7C6547;
+  }
+}
+
+/* Placed after reduced-motion so forced-colors always preserves system text and SVG stroke colors */
+@media (forced-colors: active) {
+  .about-principles__closing-text {
+    background-image: none;
+    -webkit-text-fill-color: CanvasText;
+    color: CanvasText;
+  }
+
+  .about-principles__divider,
+  .about-principles__pillars-rule,
+  .about-principles__pillars-sep,
+  .about-principles__value-rule,
+  .about-principles__closing-rule {
+    background-color: CanvasText;
+  }
+
+  .about-principles .svg-stroke-guide,
+  .about-principles .svg-stroke-primary,
+  .about-principles .svg-stroke-secondary {
+    stroke: CanvasText;
+  }
+
+  .about-principles .svg-fill-accent {
+    fill: CanvasText;
+  }
+}

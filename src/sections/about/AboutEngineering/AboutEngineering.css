@@ -1,0 +1,288 @@
+.about-engineering {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  padding-block: clamp(4.5rem, 3rem + 5.5vw, 9.5rem);
+}
+
+/* Metadata Header */
+.about-engineering__header {
+  margin-bottom: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
+}
+
+.about-engineering__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(0.875rem, 0.7rem + 0.6vw, 1.25rem);
+}
+
+.about-engineering__meta-item {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #B5B1A8;
+}
+
+.about-engineering__meta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-background);
+}
+
+.about-engineering__marker {
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.about-engineering__divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(245, 242, 235, 0.16);
+  transform-origin: left center;
+}
+
+/* Editorial Headline */
+.about-engineering__intro {
+  margin-bottom: clamp(3rem, 2rem + 4vw, 5.5rem);
+}
+
+.about-engineering__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.1rem + 4vw, 5.75rem);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+  color: var(--color-background);
+  max-width: 64rem;
+  margin-bottom: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.about-engineering__headline-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.about-engineering__headline-inner {
+  display: block;
+}
+
+.about-engineering__headline-accent {
+  color: var(--color-accent);
+}
+
+.about-engineering__subtext {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.88rem + 0.35vw, 1.1875rem);
+  line-height: 1.62;
+  color: #C7C3BA;
+  max-width: 40rem;
+}
+
+/* Asymmetric Two-Column Composition (58% Visualization / 42% Principles) */
+.about-engineering__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  column-gap: clamp(2.5rem, 1.5rem + 4vw, 6.5rem);
+  align-items: start;
+}
+
+.about-engineering__visual-col {
+  align-self: stretch;
+}
+
+.about-engineering__sticky {
+  position: static;
+  top: calc(var(--header-height) + clamp(1.5rem, 3vh, 2.5rem));
+}
+
+.about-engineering[data-sticky='true'] .about-engineering__sticky {
+  position: sticky;
+}
+
+.about-engineering__figure {
+  width: 100%;
+}
+
+.about-engineering__canvas {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid rgba(245, 242, 235, 0.14);
+  background-color: #191917;
+  padding: clamp(0.75rem, 1.5vw, 1.5rem);
+}
+
+.about-engineering__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Scoped Architectural SVG Styles */
+.about-engineering .eng-stroke-guide {
+  stroke: rgba(245, 242, 235, 0.16);
+  stroke-width: 1;
+}
+
+.about-engineering .eng-stroke-primary {
+  stroke: #F5F2EB;
+  stroke-width: 1.6;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+.about-engineering .eng-stroke-secondary {
+  stroke: rgba(245, 242, 235, 0.48);
+  stroke-width: 1.1;
+  stroke-linecap: square;
+}
+
+.about-engineering .eng-stroke-accent {
+  stroke: #B49A78;
+  stroke-width: 1.25;
+  stroke-linecap: square;
+}
+
+.about-engineering .eng-fill-plane {
+  fill: rgba(180, 154, 120, 0.1);
+}
+
+.about-engineering .eng-fill-slab {
+  fill: rgba(245, 242, 235, 0.05);
+}
+
+.about-engineering .eng-fill-node {
+  fill: #B49A78;
+}
+
+.about-engineering__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.875rem;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: #B5B1A8;
+}
+
+/* Engineering Principles List */
+.about-engineering__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-engineering__item-rule {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(245, 242, 235, 0.16);
+  transform-origin: left center;
+}
+
+.about-engineering__item-body {
+  padding-block: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+}
+
+.about-engineering__item-index {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--color-accent);
+  margin-bottom: 0.875rem;
+}
+
+.about-engineering__item-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.15rem + 1.2vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--color-background);
+  margin-bottom: 0.5rem;
+}
+
+.about-engineering__item-lead {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.9rem + 0.25vw, 1.0625rem);
+  font-weight: 500;
+  color: var(--color-accent);
+  margin-bottom: 0.875rem;
+}
+
+.about-engineering__item-desc {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: #C7C3BA;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 960.98px) {
+  .about-engineering {
+    padding-block: clamp(4rem, 3rem + 3.5vw, 6.25rem);
+  }
+
+  .about-engineering__grid {
+    grid-template-columns: 1fr;
+    gap: clamp(2.5rem, 4vw, 3.5rem);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .about-engineering__canvas {
+    aspect-ratio: 560 / 436;
+    padding: 0.375rem;
+  }
+
+  .about-engineering .eng-stroke-primary {
+    stroke-width: 1.85;
+  }
+
+  .about-engineering .eng-stroke-secondary {
+    stroke-width: 1.25;
+  }
+
+  .about-engineering .eng-stroke-accent {
+    stroke-width: 1.4;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-engineering__meta-tag,
+  .about-engineering__caption-secondary {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .about-engineering__divider,
+  .about-engineering__item-rule {
+    background-color: CanvasText;
+  }
+
+  .about-engineering .eng-stroke-guide,
+  .about-engineering .eng-stroke-primary,
+  .about-engineering .eng-stroke-secondary,
+  .about-engineering .eng-stroke-accent {
+    stroke: CanvasText;
+  }
+
+  .about-engineering .eng-fill-node {
+    fill: CanvasText;
+  }
+
+  .about-engineering .eng-fill-plane,
+  .about-engineering .eng-fill-slab {
+    fill: transparent;
+  }
+}

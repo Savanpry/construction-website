@@ -1,0 +1,345 @@
+.contact-cta {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  padding-block: clamp(4.5rem, 3rem + 5.5vw, 9rem);
+}
+
+/* Area A: Architectural Metadata */
+.contact-cta__header {
+  margin-bottom: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
+}
+
+.contact-cta__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(0.875rem, 0.7rem + 0.6vw, 1.25rem);
+}
+
+.contact-cta__meta-item {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--color-muted);
+}
+
+.contact-cta__meta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-primary);
+}
+
+.contact-cta__marker {
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.contact-cta__divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-color);
+  transform-origin: left center;
+}
+
+/* Area B & C: Asymmetric Headline & Conversion Composition */
+.contact-cta__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  align-items: end;
+  gap: clamp(2rem, 1rem + 4vw, 6rem);
+  margin-bottom: clamp(3rem, 2rem + 4vw, 5.5rem);
+}
+
+.contact-cta__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.375rem, 1.05rem + 4.5vw, 6.5rem);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  color: var(--color-primary);
+}
+
+.contact-cta__headline-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.contact-cta__headline-inner {
+  display: block;
+}
+
+.contact-cta__headline-accent {
+  --reveal-progress: 0%;
+  color: #7C6547;
+}
+
+@supports (-webkit-background-clip: text) or (background-clip: text) {
+  .contact-cta__headline-accent {
+    background-image: linear-gradient(
+      90deg,
+      #7C6547 var(--reveal-progress),
+      #76726B var(--reveal-progress)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+@media (forced-colors: active) {
+  .contact-cta__headline-accent {
+    background-image: none;
+    -webkit-text-fill-color: CanvasText;
+    color: CanvasText;
+  }
+}
+
+.contact-cta__conversion {
+  max-width: 28rem;
+  padding-bottom: 0.35rem;
+}
+
+.contact-cta__copy {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.88rem + 0.3vw, 1.125rem);
+  line-height: 1.6;
+  color: rgba(21, 21, 21, 0.82);
+  margin-bottom: clamp(1.5rem, 2vw, 2.25rem);
+}
+
+.contact-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(1.25rem, 2vw, 2rem);
+}
+
+/* Primary CTA */
+.contact-cta__primary {
+  display: inline-block;
+}
+
+.contact-cta__primary:focus-visible,
+.contact-cta__secondary:focus-visible {
+  outline: 2px solid #7C6547;
+  outline-offset: 4px;
+}
+
+.contact-cta__primary-visual {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 50px;
+  padding: 0.9375rem 1.75rem;
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  border: 1px solid var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  overflow: hidden;
+  pointer-events: none;
+  transition:
+    color var(--duration-base) var(--ease-architectural),
+    border-color var(--duration-base) var(--ease-architectural);
+}
+
+.contact-cta__primary-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-accent);
+  transform: scaleY(0);
+  transform-origin: bottom center;
+  transition: transform var(--duration-base) var(--ease-architectural);
+  z-index: 0;
+}
+
+.contact-cta__primary-label,
+.contact-cta__primary .contact-cta__arrow {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-cta__primary:hover .contact-cta__primary-visual,
+.contact-cta__primary:focus-visible .contact-cta__primary-visual {
+  color: var(--color-primary);
+  border-color: var(--color-accent);
+}
+
+.contact-cta__primary:hover .contact-cta__primary-visual::before,
+.contact-cta__primary:focus-visible .contact-cta__primary-visual::before {
+  transform: scaleY(1);
+}
+
+/* Secondary CTA */
+.contact-cta__secondary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding-block: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  transition: color var(--duration-fast) ease;
+}
+
+.contact-cta__secondary::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0.35rem;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0.32);
+  transform-origin: left center;
+  transition: transform var(--duration-base) var(--ease-architectural);
+}
+
+.contact-cta__secondary:hover,
+.contact-cta__secondary:focus-visible {
+  color: #7C6547;
+}
+
+.contact-cta__secondary:hover::after,
+.contact-cta__secondary:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.contact-cta__arrow {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  transition: transform var(--duration-base) var(--ease-architectural);
+}
+
+.contact-cta__primary:hover .contact-cta__arrow,
+.contact-cta__primary:focus-visible .contact-cta__arrow,
+.contact-cta__secondary:hover .contact-cta__arrow,
+.contact-cta__secondary:focus-visible .contact-cta__arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Area D: Panoramic Architectural Image Statement */
+.contact-cta__figure {
+  width: 100%;
+}
+
+.contact-cta__media-mask {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2.6 / 1;
+  overflow: hidden;
+  background-color: #E5E0D5;
+}
+
+.contact-cta__media-parallax {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+  .contact-cta__media-parallax {
+    top: -6%;
+    height: 112%;
+  }
+}
+
+.contact-cta__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.contact-cta__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.875rem;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--color-muted);
+}
+
+/* Tablet */
+@media (max-width: 960.98px) {
+  .contact-cta {
+    padding-block: clamp(4rem, 3rem + 3.5vw, 6.25rem);
+  }
+
+  .contact-cta__top {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .contact-cta__conversion {
+    padding-bottom: 0;
+  }
+
+  .contact-cta__media-mask {
+    aspect-ratio: 2 / 1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .contact-cta__media-mask {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-cta__meta-tag,
+  .contact-cta__caption-secondary {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-cta__headline-accent {
+    --reveal-progress: 100%;
+    -webkit-text-fill-color: #7C6547;
+  }
+
+  .contact-cta__media-parallax {
+    top: 0;
+    height: 100%;
+  }
+
+  .contact-cta__primary-visual,
+  .contact-cta__primary-visual::before,
+  .contact-cta__secondary,
+  .contact-cta__secondary::after,
+  .contact-cta__arrow {
+    transition: none;
+  }
+
+  .contact-cta__primary:hover .contact-cta__arrow,
+  .contact-cta__primary:focus-visible .contact-cta__arrow,
+  .contact-cta__secondary:hover .contact-cta__arrow,
+  .contact-cta__secondary:focus-visible .contact-cta__arrow {
+    transform: none;
+  }
+}

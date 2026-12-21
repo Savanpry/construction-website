@@ -1,0 +1,56 @@
+:root {
+  /* Brand Palette */
+  --color-primary: #151515;
+  --color-background: #F5F2EB;
+  --color-accent: #B49A78;
+  --color-muted: #777772;
+  --color-white: #FFFFFF;
+
+  /* Derived Surface & Border Tokens */
+  --color-surface-elevated: #FAF8F3;
+  --color-surface-dark: #1C1C1A;
+  --border-color: rgba(21, 21, 21, 0.12);
+  --border-color-strong: rgba(21, 21, 21, 0.28);
+  --border-color-accent: rgba(180, 154, 120, 0.45);
+
+  /* Typography Families */
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope Variable', 'Manrope', system-ui, -apple-system, sans-serif;
+
+  /* Fluid Type Scale (320px -> 1920px) */
+  --text-display: clamp(2.75rem, 1.5rem + 5.2vw, 7.25rem);
+  --text-h1: clamp(2.25rem, 1.35rem + 3.6vw, 5.25rem);
+  --text-h2: clamp(1.75rem, 1.2rem + 2.2vw, 3.5rem);
+  --text-h3: clamp(1.25rem, 1.05rem + 0.9vw, 2rem);
+  --text-body: clamp(0.9375rem, 0.9rem + 0.2vw, 1.125rem);
+  --text-small: clamp(0.8125rem, 0.79rem + 0.12vw, 0.9375rem);
+  --text-eyebrow: clamp(0.6875rem, 0.66rem + 0.12vw, 0.8125rem);
+
+  /* Line Heights */
+  --leading-display: 0.95;
+  --leading-heading: 1.08;
+  --leading-body: 1.6;
+  --leading-eyebrow: 1.2;
+
+  /* Layout & Spacing */
+  --container-max-width: 1520px;
+  --page-padding-x: clamp(1.25rem, 0.6rem + 3.2vw, 4.5rem);
+  --section-space-sm: clamp(3rem, 2rem + 4vw, 6rem);
+  --section-space-md: clamp(4.5rem, 3rem + 6vw, 9rem);
+  --section-space-lg: clamp(6rem, 4rem + 8vw, 12.5rem);
+
+  /* Grid Gaps */
+  --grid-gap-sm: clamp(0.75rem, 0.5rem + 1vw, 1.5rem);
+  --grid-gap-md: clamp(1.25rem, 0.8rem + 1.8vw, 2.5rem);
+  --grid-gap-lg: clamp(2rem, 1.2rem + 3vw, 4.5rem);
+
+  /* Motion Tokens */
+  --duration-fast: 220ms;
+  --duration-base: 450ms;
+  --duration-slow: 800ms;
+  --duration-reveal: 1100ms;
+
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+}

@@ -1,0 +1,366 @@
+.process-section {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  padding-top: clamp(4.5rem, 3rem + 5.5vw, 9rem);
+  padding-bottom: clamp(4.5rem, 3rem + 5.5vw, 8.5rem);
+}
+
+/* Metadata Header */
+.process-section__header {
+  margin-bottom: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
+}
+
+.process-section__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(0.875rem, 0.7rem + 0.6vw, 1.25rem);
+}
+
+.process-section__meta-item {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #B5B1A8;
+}
+
+.process-section__meta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-background);
+}
+
+.process-section__marker {
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.process-section__divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(245, 242, 235, 0.16);
+  transform-origin: left center;
+}
+
+/* Editorial Headline */
+.process-section__intro {
+  margin-bottom: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
+}
+
+.process-section__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 1.1rem + 3.8vw, 5.5rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: var(--color-background);
+  max-width: 62rem;
+  margin-bottom: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.process-section__headline-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.process-section__headline-inner {
+  display: block;
+}
+
+.process-section__headline-accent {
+  color: var(--color-accent);
+}
+
+.process-section__subtext {
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 0.88rem + 0.3vw, 1.125rem);
+  line-height: 1.55;
+  color: #B5B1A8;
+  max-width: 36rem;
+}
+
+/* Safe Default: Vertical Editorial Layout (Progressive Enhancement) */
+.process-section__stage {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.process-section__visual,
+.process-section__progress {
+  display: none;
+}
+
+.process-section__stages {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.process-section__stage-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.process-section__mobile-rule {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: rgba(245, 242, 235, 0.16);
+  transform-origin: left center;
+}
+
+.process-section__stage-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #B5B1A8;
+  margin-bottom: 1rem;
+}
+
+.process-section__stage-index {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.process-section__stage-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.2rem + 1.8vw, 3rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-background);
+  margin-bottom: 1rem;
+}
+
+.process-section__stage-title-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.process-section__stage-title-inner {
+  display: block;
+}
+
+.process-section__stage-desc {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: #C7C3BA;
+  max-width: 32rem;
+}
+
+.process-section__mobile-figure {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+}
+
+.process-section__mobile-mask {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: #1F1F1D;
+}
+
+.process-section__mobile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.process-section__mobile-caption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: #B5B1A8;
+}
+
+/* Explicit Pinned Desktop Mode (Activated Only When Eligible & Viewport Fits) */
+.process-section[data-layout='pinned'] .process-section__stage {
+  grid-template-columns: minmax(0, 56fr) minmax(0, 44fr);
+  align-items: center;
+  gap: clamp(2.5rem, 1.5rem + 4vw, 6rem);
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-top: calc(var(--header-height) + clamp(1.25rem, 2.5vh, 2.5rem));
+  padding-bottom: clamp(1.5rem, 3vh, 2.5rem);
+}
+
+.process-section[data-layout='pinned'] .process-section__visual {
+  display: block;
+  width: 100%;
+}
+
+.process-section[data-layout='pinned'] .process-section__visual-reveal {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: clamp(24rem, 66vh, 46rem);
+  overflow: hidden;
+  background-color: #1F1F1D;
+}
+
+.process-section[data-layout='pinned'] .process-section__visual-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.process-section[data-layout='pinned'] .process-section__layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.process-section[data-layout='pinned'] .process-section__layer-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.process-section[data-layout='pinned'] .process-section__desktop-captions {
+  position: relative;
+  height: 1.75rem;
+  margin-top: 0.875rem;
+}
+
+.process-section[data-layout='pinned'] .process-section__desktop-caption {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: #B5B1A8;
+}
+
+.process-section[data-layout='pinned'] .process-section__narrative {
+  width: 100%;
+}
+
+.process-section[data-layout='pinned'] .process-section__narrative-enter {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(2rem, 4vh, 3.5rem);
+}
+
+.process-section[data-layout='pinned'] .process-section__progress {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.process-section__progress-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.process-section__counter {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-background);
+}
+
+.process-section__progress-label {
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  letter-spacing: 0.14em;
+  color: #A39F96;
+}
+
+.process-section__progress-track {
+  position: relative;
+  width: 100%;
+  height: 1px;
+  background-color: rgba(245, 242, 235, 0.18);
+  overflow: hidden;
+}
+
+.process-section__progress-fill {
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.process-section__stage-pills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1.25rem;
+  padding-top: 0.25rem;
+}
+
+.process-section__stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  color: #A39F96;
+  transition: color var(--duration-fast) ease;
+}
+
+.process-section__stage-pill.is-active {
+  color: var(--color-accent);
+}
+
+.process-section[data-layout='pinned'] .process-section__stages {
+  position: relative;
+  display: block;
+  min-height: clamp(14rem, 24vh, 18rem);
+}
+
+.process-section[data-layout='pinned'] .process-section__stage-item {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.process-section[data-layout='pinned'] .process-section__mobile-rule,
+.process-section[data-layout='pinned'] .process-section__mobile-figure {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .process-section__meta-tag {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .process-section__stage-pill {
+    transition: none;
+  }
+}
