@@ -1,0 +1,11 @@
+[build]
+  # Install dependencies from the lockfile if they are missing, then build.
+  # Normal Netlify builds already install them, so `npm ci` is skipped there.
+  command = "( [ -x node_modules/.bin/tsc ] || npm ci --no-audit --no-fund ) && npm run build"
+  publish = "dist"
+
+# Single-page app fallback so React Router routes (e.g. /about) work on refresh and direct visits
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
