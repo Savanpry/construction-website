@@ -1,0 +1,266 @@
+.projects-closing-cta {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  padding-top: clamp(5rem, 8.5vh, 7.5rem);
+  padding-bottom: clamp(2.5rem, 4.5vh, 4rem);
+  overflow-x: clip;
+}
+
+/* Stage A — Structural Introduction */
+.pc-cta__top {
+  margin-bottom: clamp(2.75rem, 5.5vh, 4.75rem);
+}
+
+.pc-cta__meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: clamp(0.85rem, 1.5vh, 1.25rem);
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(245, 242, 235, 0.72);
+}
+
+.pc-cta__meta-index {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-background);
+}
+
+.pc-cta__meta-dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.pc-cta__meta-tag {
+  color: rgba(245, 242, 235, 0.56);
+}
+
+.pc-cta__rule {
+  height: 1px;
+  background-color: rgba(245, 242, 235, 0.16);
+  transform-origin: left center;
+}
+
+.pc-cta__rule--top {
+  width: 100%;
+}
+
+/* Stage B — Oversized Editorial Headline */
+.pc-cta__main {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 5.5vh, 4.5rem);
+}
+
+.pc-cta__headline {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 1.35rem + 5.2vw, 6.75rem);
+  font-weight: 500;
+  line-height: 1.01;
+  letter-spacing: -0.03em;
+  color: var(--color-background);
+  max-width: 14ch;
+}
+
+.pc-cta__line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+}
+
+.pc-cta__line-inner {
+  display: block;
+}
+
+.pc-cta__line-inner--accent {
+  color: var(--color-accent);
+}
+
+/* Stage C — Asymmetric Secondary Composition */
+.pc-cta__secondary {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  column-gap: var(--grid-gap-lg);
+  row-gap: var(--grid-gap-md);
+  align-items: end;
+}
+
+.pc-cta__copy {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.94rem + 0.35vw, 1.25rem);
+  line-height: 1.62;
+  color: rgba(245, 242, 235, 0.78);
+  max-width: 38ch;
+  grid-column: 2;
+}
+
+.pc-cta__action-wrap {
+  grid-column: 2;
+  margin-top: clamp(1.25rem, 2.5vh, 2rem);
+}
+
+.pc-cta__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 52px;
+  padding: 0.45rem 0.55rem 0.45rem 1.5rem;
+  border: 1px solid rgba(245, 242, 235, 0.28);
+  border-radius: 999px;
+  color: var(--color-background);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition:
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pc-cta__arrow-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(180, 154, 120, 0.55);
+  color: var(--color-accent);
+  flex-shrink: 0;
+  transition:
+    background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pc-cta__arrow-icon {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pc-cta__button:hover {
+    border-color: var(--color-accent);
+    background-color: rgba(180, 154, 120, 0.08);
+  }
+
+  .pc-cta__button:hover .pc-cta__arrow-circle {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-primary);
+  }
+
+  .pc-cta__button:hover .pc-cta__arrow-icon {
+    transform: translate(3px, -3px);
+  }
+}
+
+.pc-cta__button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-color: var(--color-accent);
+}
+
+.pc-cta__button:focus-visible .pc-cta__arrow-circle {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.pc-cta__button:focus-visible .pc-cta__arrow-icon {
+  transform: translate(3px, -3px);
+}
+
+/* Stage D — Closing Editorial Detail */
+.pc-cta__closing {
+  margin-top: clamp(3.5rem, 7vh, 5.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.pc-cta__rule--bottom {
+  width: clamp(6rem, 16vw, 12rem);
+  background-color: rgba(180, 154, 120, 0.45);
+}
+
+.pc-cta__signature {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(245, 242, 235, 0.56);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .pc-cta__headline {
+    max-width: 100%;
+  }
+
+  .pc-cta__secondary {
+    grid-template-columns: 1fr;
+  }
+
+  .pc-cta__copy,
+  .pc-cta__action-wrap {
+    grid-column: 1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .pc-cta__meta-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .pc-cta__headline {
+    font-size: clamp(2.35rem, 1.5rem + 4.5vw, 3.35rem);
+  }
+
+  .pc-cta__action-wrap {
+    width: 100%;
+  }
+
+  .pc-cta__button {
+    width: 100%;
+    justify-content: space-between;
+    padding-left: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-cta__button,
+  .pc-cta__arrow-circle,
+  .pc-cta__arrow-icon {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .pc-cta__rule {
+    background-color: CanvasText;
+  }
+
+  .pc-cta__meta-dot {
+    background-color: Highlight;
+  }
+
+  .pc-cta__button,
+  .pc-cta__arrow-circle {
+    border-color: LinkText;
+  }
+}

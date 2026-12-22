@@ -1,14 +1,20 @@
+import { lazy } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import { SmoothScroll } from '@/components/common/SmoothScroll';
 import { MainLayout } from '@/layouts/MainLayout';
-import { About } from '@/pages/About/About';
-import { Contact } from '@/pages/Contact/Contact';
-import { Home } from '@/pages/Home/Home';
-import { NotFound } from '@/pages/NotFound/NotFound';
-import { ProjectDetails } from '@/pages/Projects/ProjectDetails';
-import { Projects } from '@/pages/Projects/Projects';
-import { ServiceDetails } from '@/pages/Services/ServiceDetails';
-import { Services } from '@/pages/Services/Services';
+
+const Home = lazy(() => import('@/pages/Home/Home').then((m) => ({ default: m.Home })));
+const About = lazy(() => import('@/pages/About/About').then((m) => ({ default: m.About })));
+const Services = lazy(() => import('@/pages/Services/Services').then((m) => ({ default: m.Services })));
+const ServiceDetails = lazy(() =>
+  import('@/pages/Services/ServiceDetails').then((m) => ({ default: m.ServiceDetails })),
+);
+const Projects = lazy(() => import('@/pages/Projects/Projects').then((m) => ({ default: m.Projects })));
+const ProjectDetails = lazy(() =>
+  import('@/pages/Projects/ProjectDetails').then((m) => ({ default: m.ProjectDetails })),
+);
+const Contact = lazy(() => import('@/pages/Contact/Contact').then((m) => ({ default: m.Contact })));
+const NotFound = lazy(() => import('@/pages/NotFound/NotFound').then((m) => ({ default: m.NotFound })));
 
 export function App() {
   return (

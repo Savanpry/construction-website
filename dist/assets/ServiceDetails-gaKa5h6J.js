@@ -1,0 +1,1 @@
+import{j as s}from"./index-DY7PCyx_.js";import{d as r}from"./vendor-react-CbABiI5j.js";import"./vendor-motion-BI9EW9uF.js";function o(){const{slug:e}=r();return s.jsxs("section",{className:"container",children:[s.jsx("h1",{children:"Service Details"}),s.jsx("p",{children:e})]})}export{o as ServiceDetails};

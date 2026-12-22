@@ -1,0 +1,1 @@
+import{j as o}from"./index-DY7PCyx_.js";import{L as n}from"./vendor-react-CbABiI5j.js";import"./vendor-motion-BI9EW9uF.js";function i(){return o.jsxs("section",{className:"container",children:[o.jsx("h1",{children:"Page Not Found"}),o.jsx(n,{to:"/",children:"Return Home"})]})}export{i as NotFound};

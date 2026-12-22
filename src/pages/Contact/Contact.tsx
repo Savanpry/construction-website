@@ -1,7 +1,13 @@
+import { ContactHero } from '@/sections/contact/ContactHero/ContactHero';
+import { ContactInquiry } from '@/sections/contact/ContactInquiry/ContactInquiry';
+import { ContactInformation } from '@/sections/contact/ContactInformation/ContactInformation';
+
 export function Contact() {
   return (
-    <section className="container">
-      <h1>Contact</h1>
-    </section>
+    <>
+      <ContactHero />
+      <ContactInquiry />
+      <ContactInformation />
+    </>
   );
 }

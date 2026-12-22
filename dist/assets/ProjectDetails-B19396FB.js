@@ -1,0 +1,1 @@
+import{j as s}from"./index-DY7PCyx_.js";import{d as t}from"./vendor-react-CbABiI5j.js";import"./vendor-motion-BI9EW9uF.js";function n(){const{slug:r}=t();return s.jsxs("section",{className:"container",children:[s.jsx("h1",{children:"Project Details"}),s.jsx("p",{children:r})]})}export{n as ProjectDetails};
